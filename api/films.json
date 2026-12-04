@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-03T22:02:25.714052",
-  "updated_date": "2026-12-03",
-  "week_start": "2026/12/03",
-  "week_end": "2026/12/09",
+  "updated": "2026-12-04T11:29:26.446929",
+  "updated_date": "2026-12-04",
+  "week_start": "2026/12/04",
+  "week_end": "2026/12/10",
   "theater_urls": {
     "新文芸坐": "https://www.shin-bungeiza.com/",
     "早稲田松竹": "https://wasedashochiku.co.jp/",
@@ -31,11 +31,11 @@
       "times": [
         "14:54",
         "00:00",
-        "06:30",
+        "04:54",
         "00:00",
         "23:54",
         "09:00",
-        "15:30",
+        "13:54",
         "09:00",
         "10:50",
         "15:05",
@@ -48,7 +48,7 @@
         "10:10",
         "10:10"
       ],
-      "period": "12/03〜12/09",
+      "period": "12/04〜12/10",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -59,11 +59,11 @@
       "times": [
         "14:54",
         "00:00",
-        "06:30",
+        "04:54",
         "00:00",
         "23:54",
         "09:00",
-        "15:30",
+        "13:54",
         "09:00",
         "10:50",
         "15:05",
@@ -71,7 +71,7 @@
         "17:10",
         "19:00"
       ],
-      "period": "12/03〜12/09",
+      "period": "12/04〜12/10",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -82,11 +82,11 @@
       "times": [
         "14:54",
         "00:00",
-        "06:30",
+        "04:54",
         "00:00",
         "23:54",
         "09:00",
-        "15:30",
+        "13:54",
         "09:00",
         "10:50",
         "15:05",
@@ -96,7 +96,7 @@
         "19:20",
         "21:20"
       ],
-      "period": "12/03〜12/09",
+      "period": "12/04〜12/10",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -107,11 +107,11 @@
       "times": [
         "14:54",
         "00:00",
-        "06:30",
+        "04:54",
         "00:00",
         "23:54",
         "09:00",
-        "15:30",
+        "13:54",
         "09:00",
         "10:50",
         "15:05",
@@ -121,100 +121,10 @@
         "19:20",
         "21:20"
       ],
-      "period": "12/03〜12/09",
+      "period": "12/04〜12/10",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
-    },
-    {
-      "title": "上映中作品",
-      "director": "",
-      "times": [],
-      "period": "上映中",
-      "theater": "キネカ大森",
-      "area": "大森",
-      "url": "https://ttcg.jp/cineka_omori/"
-    },
-    {
-      "title": "上映中作品",
-      "director": "",
-      "times": [],
-      "period": "上映中",
-      "theater": "キネカ大森",
-      "area": "大森",
-      "url": "https://ttcg.jp/cineka_omori/"
-    },
-    {
-      "title": "VIVANT",
-      "director": "",
-      "times": [],
-      "period": "上映中",
-      "theater": "キネカ大森",
-      "area": "大森",
-      "url": "https://ttcg.jp/cineka_omori/"
-    },
-    {
-      "title": "【名画座2本立て】12月ラインナップ🎬",
-      "director": "",
-      "times": [],
-      "period": "上映中",
-      "theater": "キネカ大森",
-      "area": "大森",
-      "url": "https://ttcg.jp/cineka_omori/"
-    },
-    {
-      "title": "南極料理人 ４Kリマスター",
-      "director": "",
-      "times": [],
-      "period": "上映中",
-      "theater": "キネカ大森",
-      "area": "大森",
-      "url": "https://ttcg.jp/cineka_omori/"
-    },
-    {
-      "title": "上映中作品",
-      "director": "",
-      "times": [],
-      "period": "上映中",
-      "theater": "テアトル新宿",
-      "area": "新宿",
-      "url": "https://ttcg.jp/theatre_shinjuku/"
-    },
-    {
-      "title": "上映中作品",
-      "director": "",
-      "times": [],
-      "period": "上映中",
-      "theater": "テアトル新宿",
-      "area": "新宿",
-      "url": "https://ttcg.jp/theatre_shinjuku/"
-    },
-    {
-      "title": "12/12㊏",
-      "director": "",
-      "times": [],
-      "period": "上映中",
-      "theater": "テアトル新宿",
-      "area": "新宿",
-      "url": "https://ttcg.jp/theatre_shinjuku/"
-    },
-    {
-      "title": "テアトルアニメゼミ2026",
-      "director": "",
-      "times": [],
-      "period": "上映中",
-      "theater": "テアトル新宿",
-      "area": "新宿",
-      "url": "https://ttcg.jp/theatre_shinjuku/"
-    },
-    {
-      "title": "12/18㈮ 開催",
-      "director": "",
-      "times": [],
-      "period": "上映中",
-      "theater": "テアトル新宿",
-      "area": "新宿",
-      "url": "https://ttcg.jp/theatre_shinjuku/"
     },
     {
       "title": "アップリンク吉祥寺",
