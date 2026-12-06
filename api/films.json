@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-05T04:11:06.164697",
-  "updated_date": "2026-12-05",
-  "week_start": "2026/12/05",
-  "week_end": "2026/12/11",
+  "updated": "2026-12-06T03:47:02.207359",
+  "updated_date": "2026-12-06",
+  "week_start": "2026/12/06",
+  "week_end": "2026/12/12",
   "theater_urls": {
     "新文芸坐": "https://www.shin-bungeiza.com/",
     "早稲田松竹": "https://wasedashochiku.co.jp/",
@@ -60,7 +60,7 @@
         "10:00",
         "10:00"
       ],
-      "period": "12/05〜12/11",
+      "period": "12/06〜12/12",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -86,7 +86,7 @@
         "19:35",
         "21:20"
       ],
-      "period": "12/05〜12/11",
+      "period": "12/06〜12/12",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -110,7 +110,7 @@
         "17:10",
         "19:15"
       ],
-      "period": "12/05〜12/11",
+      "period": "12/06〜12/12",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -150,7 +150,7 @@
         "10:00",
         "10:00"
       ],
-      "period": "12/05〜12/11",
+      "period": "12/06〜12/12",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
