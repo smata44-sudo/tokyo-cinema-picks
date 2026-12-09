@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-08T08:05:30.209444",
-  "updated_date": "2026-12-08",
-  "week_start": "2026/12/08",
-  "week_end": "2026/12/14",
+  "updated": "2026-12-09T07:34:56.693609",
+  "updated_date": "2026-12-09",
+  "week_start": "2026/12/09",
+  "week_end": "2026/12/15",
   "theater_urls": {
     "新文芸坐": "https://www.shin-bungeiza.com/",
     "早稲田松竹": "https://wasedashochiku.co.jp/",
@@ -49,7 +49,7 @@
         "10:00",
         "10:00"
       ],
-      "period": "12/08〜12/14",
+      "period": "12/09〜12/15",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -73,7 +73,7 @@
         "17:10",
         "19:15"
       ],
-      "period": "12/08〜12/14",
+      "period": "12/09〜12/15",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -95,7 +95,7 @@
         "14:45",
         "16:50"
       ],
-      "period": "12/08〜12/14",
+      "period": "12/09〜12/15",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -124,7 +124,7 @@
         "10:00",
         "10:00"
       ],
-      "period": "12/08〜12/14",
+      "period": "12/09〜12/15",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -148,7 +148,7 @@
       "url": "https://ttcg.jp/cineka_omori/"
     },
     {
-      "title": "VIVANT",
+      "title": "KINECA PICKS 2026",
       "director": "",
       "times": [],
       "period": "上映中",
@@ -157,7 +157,7 @@
       "url": "https://ttcg.jp/cineka_omori/"
     },
     {
-      "title": "【名画座2本立て】12月ラインナップ🎬",
+      "title": "ファーザー マザー シスター ブラザー",
       "director": "",
       "times": [],
       "period": "上映中",
@@ -166,7 +166,7 @@
       "url": "https://ttcg.jp/cineka_omori/"
     },
     {
-      "title": "南極料理人 ４Kリマスター",
+      "title": "劇場版 薬屋のひとりごと 亡妃の秘宝",
       "director": "",
       "times": [],
       "period": "上映中",
