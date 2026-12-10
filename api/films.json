@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-09T07:34:56.693609",
-  "updated_date": "2026-12-09",
-  "week_start": "2026/12/09",
-  "week_end": "2026/12/15",
+  "updated": "2026-12-10T11:11:07.109537",
+  "updated_date": "2026-12-10",
+  "week_start": "2026/12/10",
+  "week_end": "2026/12/16",
   "theater_urls": {
     "新文芸坐": "https://www.shin-bungeiza.com/",
     "早稲田松竹": "https://wasedashochiku.co.jp/",
@@ -49,7 +49,7 @@
         "10:00",
         "10:00"
       ],
-      "period": "12/09〜12/15",
+      "period": "12/10〜12/16",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -73,7 +73,7 @@
         "17:10",
         "19:15"
       ],
-      "period": "12/09〜12/15",
+      "period": "12/10〜12/16",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -95,7 +95,7 @@
         "14:45",
         "16:50"
       ],
-      "period": "12/09〜12/15",
+      "period": "12/10〜12/16",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -124,7 +124,7 @@
         "10:00",
         "10:00"
       ],
-      "period": "12/09〜12/15",
+      "period": "12/10〜12/16",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -193,7 +193,7 @@
       "url": "https://ttcg.jp/theatre_shinjuku/"
     },
     {
-      "title": "テアトルアニメゼミ2026",
+      "title": "12/18㈮ 開催",
       "director": "",
       "times": [],
       "period": "上映中",
@@ -202,7 +202,7 @@
       "url": "https://ttcg.jp/theatre_shinjuku/"
     },
     {
-      "title": "12/18㈮ 開催",
+      "title": "テアトルアニメゼミ2026",
       "director": "",
       "times": [],
       "period": "上映中",
