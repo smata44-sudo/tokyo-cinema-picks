@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-20T01:46:18.184097",
-  "updated_date": "2026-12-20",
-  "week_start": "2026/12/20",
-  "week_end": "2026/12/26",
+  "updated": "2026-12-21T01:57:13.579141",
+  "updated_date": "2026-12-21",
+  "week_start": "2026/12/21",
+  "week_end": "2026/12/27",
   "theater_urls": {
     "新文芸坐": "https://www.shin-bungeiza.com/",
     "早稲田松竹": "https://wasedashochiku.co.jp/",
@@ -48,7 +48,7 @@
         "9:30",
         "9:30"
       ],
-      "period": "12/20〜12/26",
+      "period": "12/21〜12/27",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -71,7 +71,7 @@
         "16:55",
         "19:25"
       ],
-      "period": "12/20〜12/26",
+      "period": "12/21〜12/27",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -96,7 +96,7 @@
         "19:40",
         "21:35"
       ],
-      "period": "12/20〜12/26",
+      "period": "12/21〜12/27",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -124,7 +124,7 @@
         "9:30",
         "9:30"
       ],
-      "period": "12/20〜12/26",
+      "period": "12/21〜12/27",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -193,15 +193,6 @@
       "url": "https://ttcg.jp/theatre_shinjuku/"
     },
     {
-      "title": "12/20㈰『361』",
-      "director": "",
-      "times": [],
-      "period": "上映中",
-      "theater": "テアトル新宿",
-      "area": "新宿",
-      "url": "https://ttcg.jp/theatre_shinjuku/"
-    },
-    {
       "title": "12/25㈮『巨頭ｵ』",
       "director": "",
       "times": [],
@@ -212,6 +203,15 @@
     },
     {
       "title": "巨頭ｵ",
+      "director": "",
+      "times": [],
+      "period": "上映中",
+      "theater": "テアトル新宿",
+      "area": "新宿",
+      "url": "https://ttcg.jp/theatre_shinjuku/"
+    },
+    {
+      "title": "南極料理人",
       "director": "",
       "times": [],
       "period": "上映中",
