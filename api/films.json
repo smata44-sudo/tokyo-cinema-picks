@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-30T03:23:15.885537",
-  "updated_date": "2026-12-30",
-  "week_start": "2026/12/30",
-  "week_end": "2027/01/05",
+  "updated": "2026-12-31T03:32:58.184796",
+  "updated_date": "2026-12-31",
+  "week_start": "2026/12/31",
+  "week_end": "2027/01/06",
   "theater_urls": {
     "新文芸坐": "https://www.shin-bungeiza.com/",
     "早稲田松竹": "https://wasedashochiku.co.jp/",
@@ -50,7 +50,7 @@
         "18:45",
         "16:55"
       ],
-      "period": "12/30〜01/05",
+      "period": "12/31〜01/06",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -80,7 +80,7 @@
         "18:45",
         "16:55"
       ],
-      "period": "12/30〜01/05",
+      "period": "12/31〜01/06",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -110,7 +110,7 @@
         "18:45",
         "16:55"
       ],
-      "period": "12/30〜01/05",
+      "period": "12/31〜01/06",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -140,7 +140,7 @@
         "18:45",
         "16:55"
       ],
-      "period": "12/30〜01/05",
+      "period": "12/31〜01/06",
       "theater": "早稲田松竹",
       "area": "高田馬場",
       "url": "https://wasedashochiku.co.jp/"
@@ -209,6 +209,15 @@
       "url": "https://ttcg.jp/theatre_shinjuku/"
     },
     {
+      "title": "年末年始",
+      "director": "",
+      "times": [],
+      "period": "上映中",
+      "theater": "テアトル新宿",
+      "area": "新宿",
+      "url": "https://ttcg.jp/theatre_shinjuku/"
+    },
+    {
       "title": "巨頭ｵ",
       "director": "",
       "times": [],
@@ -219,15 +228,6 @@
     },
     {
       "title": "すべて真夜中の恋人たち",
-      "director": "",
-      "times": [],
-      "period": "上映中",
-      "theater": "テアトル新宿",
-      "area": "新宿",
-      "url": "https://ttcg.jp/theatre_shinjuku/"
-    },
-    {
-      "title": "南極料理人",
       "director": "",
       "times": [],
       "period": "上映中",
